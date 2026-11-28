@@ -6,6 +6,8 @@ It is intended for merchants and developers who want structured data generated f
 
 Product page: [kishansavaliya.com/magento-2-structured-data.html](https://kishansavaliya.com/magento-2-structured-data.html)
 
+Built by [Kishan Savaliya](https://kishansavaliya.com/about). Need it installed or customised, or need other Magento 2 work? [Hire me](https://kishansavaliya.com/hire-me).
+
 ![Admin configuration](docs/images/admin-config.png)
 
 ## Features
