@@ -34,8 +34,8 @@ Built by [Kishan Savaliya](https://kishansavaliya.com/about). Need it installed 
 
 | Component | Supported |
 |---|---|
-| Magento Open Source | 2.4.4 to 2.4.8 |
-| Adobe Commerce | 2.4.4 to 2.4.8 |
+| Magento Open Source | 2.4.4 to 2.4.9 |
+| Adobe Commerce | 2.4.4 to 2.4.9 |
 | PHP | 8.1, 8.2, 8.3, 8.4 |
 | Themes | Luma, Hyva, and other themes that render the `head.additional` block |
 
@@ -43,7 +43,7 @@ Magento composer constraints: `magento/framework` ^103.0, `magento/module-store`
 
 ## Requirements
 
-- Magento 2.4.4 to 2.4.8 with PHP 8.1 to 8.4.
+- Magento 2.4.4 to 2.4.9 with PHP 8.1 to 8.4.
 - `mage2kishan/module-core` ^1.0 (`Panth_Core`), installed automatically by Composer.
 
 ## Installation
