@@ -2,7 +2,7 @@
     "name": "mage2kishan/module-structured-data",
     "description": "Panth Structured Data \u2014 JSON-LD schemas for Magento 2: Product, Breadcrumb, Organization, Website, Article, Review, Video, Brand, FAQ, SaleEvent, ReturnPolicy, Certification, Energy Label, Pros/Cons, and more.",
     "type": "magento2-module",
-    "version": "1.3.4",
+    "version": "1.3.5",
     "license": "MIT",
     "keywords": [
         "magento2",
@@ -28,7 +28,7 @@
         }
     ],
     "require": {
-        "php": "~8.1.0||~8.2.0||~8.3.0||~8.4.0",
+        "php": "~8.1.0||~8.2.0||~8.3.0||~8.4.0||~8.5.0",
         "mage2kishan/module-core": "^1.0",
         "magento/framework": "^103.0",
         "magento/module-store": "^101.1",
